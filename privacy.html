@@ -125,7 +125,7 @@
     <header>
       <div class="badge">QuotaHub · Privacy Policy</div>
       <h1>QuotaHub 개인정보처리방침</h1>
-      <p class="meta">최종 업데이트 / Last Updated: 2026-11-28 · 적용 버전: v2.0.0 이상</p>
+      <p class="meta">최종 업데이트 / Last Updated: 2026-11-28 · 적용 버전: v2.1.0 이상</p>
       <nav class="lang-nav" aria-label="Language navigation">
         <a href="#ko">한국어</a>
         <a href="#en">English</a>
@@ -156,24 +156,31 @@
 
       <h3>3. 제3자 제공 및 외부 서비스</h3>
       <p>
-        개발자는 사용자 데이터를 제3자에게 판매, 공유 또는 제공하지 않습니다.
+        개발자는 사용자의 개인 서버 정보나 AI 사용량 데이터를 제3자에게 판매, 공유 또는 제공하지 않습니다.
         푸시 알림 기능은 Google Firebase Cloud Messaging(FCM)을 통해 기기로 알림을 전달하며, 사용자가 등록한 모든 사용량 데이터는 사용자가 직접 관리하는 개인 서버에만 저장됩니다.
       </p>
 
-      <h3>4. 데이터 보관 및 삭제 방법</h3>
+      <h3>4. 광고 및 동의 관리 (스토어 배포판 안내)</h3>
+      <ul>
+        <li><strong>스토어 배포판 (Google Play · 원스토어):</strong> 서비스 운영을 위해 메인 탭 하단에 Google AdMob 배너 광고가 표시될 수 있습니다. 광고 표시 및 부정 클릭 방지·게재 빈도 제한을 위해 Google AdMob SDK가 기기의 광고 ID(AD_ID), 대략적인 기기 정보 및 광고 상호작용 정보를 처리할 수 있으며, 처리 기준은 <a href="https://policies.google.com/technologies/ads" style="color: var(--accent);">Google 광고 개인정보처리방침</a>을 따릅니다.</li>
+        <li><strong>동의 및 개인정보 선택 (Google UMP):</strong> 유럽경제지역(EEA)·영국·스위스 등 동의가 필요한 지역에서는 최초 실행 시 Google UMP 동의 화면을 통해 광고 개인정보 설정을 선택할 수 있으며, 앱 내 <strong>계정 &gt; 앱 · 서버 설정 &gt; 광고 개인정보 설정</strong>에서 언제든 변경할 수 있습니다.</li>
+        <li><strong>개인 직접 설치판 (direct APK):</strong> 개인·지인용 직접 설치 빌드에는 Google AdMob 및 UMP SDK와 광고 ID(<code>AD_ID</code>) 권한이 전혀 포함되지 않습니다.</li>
+      </ul>
+
+      <h3>5. 데이터 보관 및 삭제 방법</h3>
       <ul>
         <li>앱 내 <strong>계정 &gt; 앱 · 서버 설정 &gt; 연결 해제</strong>를 실행하면 기기에 저장된 서버 주소, 접속 비밀키, 푸시 등록 정보 및 모든 로컬 캐시가 즉시 삭제됩니다.</li>
         <li>앱을 기기에서 삭제하면 기기 내 모든 로컬 데이터가 함께 제거됩니다.</li>
         <li>개인 서버에 저장된 데이터는 사용자가 자신의 서버에서 언제든 직접 삭제할 수 있습니다.</li>
       </ul>
 
-      <h3>5. 비공식 독립 유틸리티 고지</h3>
+      <h3>6. 비공식 독립 유틸리티 고지</h3>
       <div class="notice">
         QuotaHub는 독립 개발된 비공식 유틸리티입니다. Google(Gemini, Antigravity) 및 Anthropic(Claude)의 공식 앱이 아니며,
         어떠한 제휴·후원·보증 관계도 없습니다. 각 서비스의 명칭과 상표는 해당 권리자에게 귀속됩니다.
       </div>
 
-      <h3>6. 문의</h3>
+      <h3>7. 문의</h3>
       <p>
         개인정보 처리와 관련한 문의는 앱 스토어 등록 개발자 연락처 또는 공식 배포 저장소의 이슈 채널을 통해 접수할 수 있습니다.
       </p>
@@ -183,7 +190,7 @@
       <h2>Privacy Policy (English)</h2>
       <p>
         QuotaHub ("the App") is an independent utility that connects to a user-owned personal server to display AI service usage quotas and reset schedules.
-        The developer does not operate a central user-data server and does not collect, sell, or share personal data with the developer or third-party advertisers.
+        The developer does not operate a central user-data server and does not collect, sell, or share your personal server credentials or AI usage records.
       </p>
 
       <h3>1. Data Processed</h3>
@@ -203,22 +210,29 @@
 
       <h3>3. Third-Party Services &amp; Data Sharing</h3>
       <p>
-        No user data is sold or shared with advertisers or analytics brokers. Push notifications are delivered via Google Firebase Cloud Messaging (FCM) to the user's device, and all quota records remain within the user's own server infrastructure.
+        The developer never sells or shares your personal server credentials or AI usage records. Push notifications are delivered via Google Firebase Cloud Messaging (FCM) to your device, and all quota records remain within your own server infrastructure.
       </p>
 
-      <h3>4. Data Retention &amp; Deletion</h3>
+      <h3>4. Advertising &amp; Consent (Store Builds)</h3>
       <ul>
-        <li>Choose <strong>Accounts &gt; App &amp; Server Settings &gt; Disconnect</strong> in the App to immediately erase stored server credentials, registration state, and all local caches on the device.</li>
+        <li><strong>Store Builds (Google Play &amp; ONE store):</strong> Store builds may display a single bottom banner ad powered by Google AdMob on the main tabs. To serve ads, prevent fraud, and measure ad performance, Google AdMob may process your device Advertising ID (<code>AD_ID</code>), coarse device/diagnostics data, and ad interaction signals in accordance with <a href="https://policies.google.com/technologies/ads" style="color: var(--accent);">Google's Advertising Privacy Policy</a>.</li>
+        <li><strong>Consent Management (Google UMP):</strong> In regions requiring consent (such as the EEA, UK, and Switzerland), the App presents Google's User Messaging Platform (UMP) consent form on launch. You can review or withdraw your choices anytime via <strong>Accounts &gt; Settings &gt; Ad privacy settings</strong>.</li>
+        <li><strong>Personal Direct-Install Builds (<code>direct</code> APK):</strong> Direct-install builds contain zero advertising SDKs (no AdMob/UMP) and do not request the <code>AD_ID</code> permission.</li>
+      </ul>
+
+      <h3>5. Data Retention &amp; Deletion</h3>
+      <ul>
+        <li>Choose <strong>Accounts &gt; Settings &gt; Disconnect</strong> in the App to immediately erase stored server credentials, registration state, and all local caches on the device.</li>
         <li>Uninstalling the App removes all remaining local data from the device.</li>
         <li>Users have full administrative control to delete data stored on their own personal server at any time.</li>
       </ul>
 
-      <h3>5. Unofficial Independent Utility Notice</h3>
+      <h3>6. Unofficial Independent Utility Notice</h3>
       <div class="notice">
         QuotaHub is an independently developed unofficial utility. It is not affiliated with, endorsed by, or sponsored by Google (Gemini, Antigravity) or Anthropic (Claude). All trademarks belong to their respective owners.
       </div>
 
-      <h3>6. Contact</h3>
+      <h3>7. Contact</h3>
       <p>
         For privacy inquiries, please contact the developer via the Google Play store listing support contact or the official project repository.
       </p>
